@@ -139,6 +139,13 @@ src/
     - 프로필 정보(이미지, 닉네임) 수정 기능
     - 내가 참여했던 거래에 대해 후기를 남길 수 있음.
 
+<img width="170"  alt="myPage1" src="https://github.com/user-attachments/assets/3b04aa32-5e49-4b4f-bd50-115ec41a3c26" />
+<img width="170" alt="myPage2" src="https://github.com/user-attachments/assets/f81bf516-8aa9-40f4-9311-588254d6f29d" />
+<img width="170" alt="myPage3" src="https://github.com/user-attachments/assets/843f7ba0-3c94-4dc2-a176-884d48916098" />
+<img width="170"  alt="myPage4" src="https://github.com/user-attachments/assets/aafefbfd-d1b9-4ba2-96c0-246376ee995b" />
+<img width="170"  alt="myPage5" src="https://github.com/user-attachments/assets/44ca6420-d6e5-4dd7-aea6-3b80ccd5d865" />
+
+
 ## 주요 아키텍처 전략
 
 - **하이브리드 렌더링 (SSR + CSR)**
