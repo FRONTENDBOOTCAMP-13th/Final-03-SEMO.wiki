@@ -1,5 +1,5 @@
 
-<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/2e6941ee-fee9-4d53-94c4-9acf09801a02" />
+<img width="1920"  alt="1" src="https://github.com/user-attachments/assets/2e6941ee-fee9-4d53-94c4-9acf09801a02" />
 
 # SEMO - 우리 학교 학생들을 위한 중고거래 플랫폼
 
