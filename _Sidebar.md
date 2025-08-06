@@ -23,7 +23,6 @@
 - 🔧 conf: 설정파일 추가/수정
 - 🔀 merge: 브랜치 합병
 
-<!--StartFragment-->
 🎉 | 초기 설정 (Init)
 -- | --
 ✨ | 기능 추가, 변경 (Feat)
@@ -40,9 +39,6 @@
 🔀 | 머지 (Merge)
 💡 | 커멘트(comment)
 ✏️ | 파일명, 폴더명을 수정한 경우(Rename)
-
-<!--EndFragment-->
-</body>
 
 ## 🪓 브랜치 규칙
 - main: 배포 가능한 안정적인 코드.
