@@ -91,40 +91,34 @@ src/
 ## 핵심 기능 및 흐름
 
 1.  **회원가입 / 로그인 (`/auth`)**
-    - 카카오 소셜 로그인을 통한 간편한 회원가입 및 로그인
-    - 학교 이메일 인증을 통해 재학생 신분 확인
-    - Zustand를 통해 로그인 상태 및 사용자 정보를 전역으로 관리
+- 카카오 소셜 로그인을 통한 간편한 회원가입 및 로그인
+- 학교 이메일 인증을 통해 재학생 신분 확인
+- Zustand를 통해 로그인 상태 및 사용자 정보를 전역으로 관리
 
 <img width="170" alt="signup1" src="https://github.com/user-attachments/assets/d9c5815c-ffae-4bb0-a595-2b1963e7f2e2" />
-
 <img width="170" alt="signup2" src="https://github.com/user-attachments/assets/32547cfa-a6e0-4486-861d-44f56bfe6486" />
-
 <img width="170" alt="signup3" src="https://github.com/user-attachments/assets/789d81c2-d61d-4646-9cd9-fa6ea2d75d5c" />
-
 <img width="170" alt="signup4" src="https://github.com/user-attachments/assets/51faacb5-3d09-49ba-8f09-45cb2a2e16dd" />
-
 <img width="170" alt="login1" src="https://github.com/user-attachments/assets/c2b57e2e-9b08-4008-bd7f-d9111bb6821e" />
 
 
 2.  **중고거래 페이지 (`/school/market`)**
-    - 판매/구매/공동구매 탭으로 구분된 상품 목록 제공
-    - 사용자는 상품 게시글 작성 시 제목, 설명, 가격, 이미지, 계좌번호 등을 입력 가능
-    - 공동구매일 경우 참여 인원 설정, 마감 타이머 설정까지 포함
+- 판매/구매/공동구매 탭으로 구분된 상품 목록 제공
+- 사용자는 상품 게시글 작성 시 제목, 설명, 가격, 이미지, 계좌번호 등을 입력 가능
+- 공동구매일 경우 참여 인원 설정, 마감 타이머 설정까지 포함
 
 <img width="170"  alt="product1" src="https://github.com/user-attachments/assets/c2ce3d03-92d0-4868-8ca2-de5ffdc967c2" />
-
 <img width="170"  alt="product3" src="https://github.com/user-attachments/assets/d94d37ff-81ba-456d-b89a-6d86ec767c81" />
-
 <img width="170"  alt="productNew1" src="https://github.com/user-attachments/assets/a5e8d1e0-6ce5-49ef-b432-5153f6cfe18a" />
-
 <img width="170" alt="productNew2" src="https://github.com/user-attachments/assets/6a0d43f4-e8bb-4af4-b804-fbebf85549e7" />
-
 
 3.  **실시간 채팅 (`/school/chat`)**
 - 상품의 상세 페이지에서 버튼을 눌러 실시간 1:1 채팅 시작 가능
 - 채팅방 생성 조건: 게시글 상세 → 채팅 버튼 클릭 시
-    - 웹소켓(WebSocket)을 기반으로 판매자와 구매자 간의 1:1 실시간 대화를 지원
-    - 이를 통해 편하게 거래를 진행할 수 있으며 거래승인 버튼으로 거래를 완료 가능
+- 채팅방 구조: 상품ID + 판매자ID + 사용자ID 등을 기반으로 고유한 채팅방 생성
+- 채팅방 목록에서도 해당 채팅방 이동 가능
+- 웹소켓(WebSocket)을 기반으로 판매자와 구매자 간의 1:1 실시간 대화를 지원
+- 이를 통해 편하게 거래를 진행할 수 있으며 거래승인 버튼으로 거래를 완료 가능
 
 <img width="170" alt="chatNotification" src="https://github.com/user-attachments/assets/9d8da073-2e6f-4bb3-8071-bbd07621f64f" />
 
@@ -132,14 +126,14 @@ src/
 
 
 4.  **사용자 프로필 및 후기 (`/school/user/[id]`)**
-    - 사용자의 판매/구매 내역 및 받은 거래 후기 확인
-    - 클라이언트 캐싱을 통해 불필요한 API 호출을 최소화하여 페이지 로딩 성능 최적화
+- 사용자의 판매/구매 내역 및 받은 거래 후기 확인
+- 클라이언트 캐싱을 통해 불필요한 API 호출을 최소화하여 페이지 로딩 성능 최적화
 
 
 5.  **마이페이지 (`/school/myPage`)**
-    - 나의 판매/구매/관심 목록 등 모든 활동 내역을 통합 관리
-    - 프로필 정보(이미지, 닉네임) 수정 기능
-    - 내가 참여했던 거래에 대해 후기를 남길 수 있음.
+- 나의 판매/구매/관심 목록 등 모든 활동 내역을 통합 관리
+- 프로필 정보(이미지, 닉네임) 수정 기능
+- 내가 참여했던 거래에 대해 후기를 남길 수 있음.
 
 <img width="170"  alt="myPage1" src="https://github.com/user-attachments/assets/3b04aa32-5e49-4b4f-bd50-115ec41a3c26" />
 <img width="170" alt="myPage2" src="https://github.com/user-attachments/assets/f81bf516-8aa9-40f4-9311-588254d6f29d" />
