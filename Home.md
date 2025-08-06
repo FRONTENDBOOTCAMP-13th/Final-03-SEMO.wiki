@@ -52,6 +52,10 @@
 
 <img width="170"  alt="product3" src="https://github.com/user-attachments/assets/d94d37ff-81ba-456d-b89a-6d86ec767c81" />
 
+<img width="170"  alt="productNew1" src="https://github.com/user-attachments/assets/a5e8d1e0-6ce5-49ef-b432-5153f6cfe18a" />
+
+<img width="170" alt="productNew2" src="https://github.com/user-attachments/assets/6a0d43f4-e8bb-4af4-b804-fbebf85549e7" />
+
 
 3.  **실시간 채팅 (`/school/chat`)**
     - 상품의 상세 페이지에서 버튼을 눌러 실시간 1:1 채팅 시작 가능
