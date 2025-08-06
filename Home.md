@@ -1,3 +1,6 @@
+
+<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/2e6941ee-fee9-4d53-94c4-9acf09801a02" />
+
 # SEMO - 우리 학교 학생들을 위한 중고거래 플랫폼
 
 > Next.js 기반으로 구현된 대학교 커뮤니티 중심의 중고거래 웹 애플리케이션입니다. 같은 학교 학생 간의 신뢰를 바탕으로 안전하고 편리한 거래 경험을 제공합니다.
