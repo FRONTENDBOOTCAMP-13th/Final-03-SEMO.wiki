@@ -36,9 +36,9 @@
 
 <img width="150"  alt="signup2" src="https://github.com/user-attachments/assets/32547cfa-a6e0-4486-861d-44f56bfe6486" />
 
-<img width="150" height="738" alt="signup3" src="https://github.com/user-attachments/assets/789d81c2-d61d-4646-9cd9-fa6ea2d75d5c" />
+<img width="150"  alt="signup3" src="https://github.com/user-attachments/assets/789d81c2-d61d-4646-9cd9-fa6ea2d75d5c" />
 
-<img width="150" height="738" alt="signup4" src="https://github.com/user-attachments/assets/51faacb5-3d09-49ba-8f09-45cb2a2e16dd" />
+<img width="150"  alt="signup4" src="https://github.com/user-attachments/assets/51faacb5-3d09-49ba-8f09-45cb2a2e16dd" />
 
 
 2.  **중고 거래 (`/school/market`)**
