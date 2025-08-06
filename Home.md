@@ -125,6 +125,11 @@ src/
     - 웹소켓(WebSocket)을 기반으로 판매자와 구매자 간의 1:1 실시간 대화를 지원
     - 이를 통해 편하게 거래를 진행할 수 있으며 거래승인 버튼으로 거래를 완료 가능
 
+<img width="170" alt="chatNotification" src="https://github.com/user-attachments/assets/9d8da073-2e6f-4bb3-8071-bbd07621f64f" />
+
+<img width="170" alt="chat1" src="https://github.com/user-attachments/assets/df666ffa-19a2-48e5-9813-010bba9df1b6" />
+
+
 4.  **사용자 프로필 및 후기 (`/school/user/[id]`)**
     - 사용자의 판매/구매 내역 및 받은 거래 후기 확인
     - 클라이언트 캐싱을 통해 불필요한 API 호출을 최소화하여 페이지 로딩 성능 최적화
