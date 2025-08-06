@@ -31,4 +31,5 @@ Gitmoji| 설명
 ## 🪓 브랜치 규칙
 
 기능 / 작업 페이지 / 작업자 이름(이니셜 가능)
+
 feat / chatPage - sol
