@@ -62,7 +62,7 @@ flowchart TD
 
 ## Work Flow
 
-<img width="2354" height="970" alt="work-flow-white" src="https://github.com/user-attachments/assets/2e5d501c-c656-44b0-ad8f-48380aa51fca" />
+<img width="2354" alt="work-flow-white" src="https://github.com/user-attachments/assets/2e5d501c-c656-44b0-ad8f-48380aa51fca" />
 
 
 ## 프로젝트 구조
