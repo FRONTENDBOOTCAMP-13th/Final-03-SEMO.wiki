@@ -134,6 +134,10 @@ src/
 - 사용자의 판매/구매 내역 및 받은 거래 후기 확인
 - 클라이언트 캐싱을 통해 불필요한 API 호출을 최소화하여 페이지 로딩 성능 최적화
 
+<img width="170" alt="profile1" src="https://github.com/user-attachments/assets/0dc645f0-ecbc-4f79-a184-b12648b095d6" />
+<img width="170" alt="profile2" src="https://github.com/user-attachments/assets/7f5957af-5d94-46e8-88ce-dcfce1a409c7" />
+
+
 
 5.  **마이페이지 (`/school/myPage`)**
 - 나의 판매/구매/관심 목록 등 모든 활동 내역을 통합 관리
