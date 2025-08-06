@@ -32,8 +32,7 @@
     - 학교 이메일 인증을 통해 재학생 신분 확인
     - Zustand를 통해 로그인 상태 및 사용자 정보를 전역으로 관리
 
-<img width="403" height="738" alt="signup1" src="https://github.com/user-attachments/assets/d9c5815c-ffae-4bb0-
-a595-2b1963e7f2e2" />
+<img width="403" height="738" alt="signup1" src="https://github.com/user-attachments/assets/d9c5815c-ffae-4bb0-a595-2b1963e7f2e2" />
 
 <img width="403" height="738" alt="signup2" src="https://github.com/user-attachments/assets/32547cfa-a6e0-4486-861d-44f56bfe6486" />
 
