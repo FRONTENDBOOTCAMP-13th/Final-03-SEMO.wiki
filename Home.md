@@ -25,6 +25,69 @@
 
 1:1 중고거래 기능뿐만 아니라 학생들 간의 공동구매 기능도 함께 제공합니다. 경제적인 부담이 큰 대학생들의 현실을 고려하여 하나의 물건을 여러개 구매하거나, 혼자 사기엔 양이 많거나 가격이 부담스러운 물품을 공동으로 구매하면 더 저렴하고 합리적인 소비가 가능합니다. 공구 참여인원 설정, 남은 인원 및 마감 시간 표시하여 공동구매 서비스를 이용할 수 있습니다.
 
+
+## User Flow
+
+```mermaid
+flowchart TD
+    subgraph "시작"
+        A[앱 진입] --> B{온보딩 확인}
+        B -- 필요함 --> C[로그인/회원가입]
+        B -- 완료됨 --> D[메인 진입]
+    end
+
+    subgraph "인증"
+        C --> E[소셜 로그인 및 학교 인증]
+        E --> D
+    end
+
+    subgraph "메인 서비스"
+        D --> F[상품 조회 및 등록]
+        F --> G[채팅 시작]
+    end
+
+    subgraph "채팅 및 거래"
+        G --> H[실시간 채팅]
+        H --> I[거래 완료 → 후기 작성]
+    end
+
+    subgraph "마이페이지"
+        D --> J[내 활동 확인 및 프로필 수정]
+    end
+
+    classDef section fill:#f0f8ff,stroke:#333,stroke-width:1.5px,color:#000;
+    class A,B,C,D,E,F,G,H,I,J section;
+
+```
+
+## 프로젝트 구조
+
+```
+src/
+├── app/ # Next.js App Router 기반 라우팅 및 페이지
+│   ├── (auth)/ # 로그인, 회원가입 등 인증 관련 페이지
+│   ├── school/ # 인증 후 접근 가능한 핵심 기능 페이지
+│   │   ├── market/ # 판매, 구매, 공동구매 등 거래 기능
+│   │   ├── user/   # 다른 사용자 프로필 조회
+│   │   ├── chat/   # 실시간 채팅
+│   │   └── myPage/ # 내 정보 및 활동 관리
+│   └── layout.tsx # 전역 레이아웃 및 프로바이더 설정
+│
+├── components/ # 재사용 가능한 UI 컴포넌트
+│   ├── common/   # 헤더, 네비게이션 등 공통 컴포넌트
+│   └── ui/       # 버튼, 인풋 등 원자적 UI 요소
+│
+├── contexts/ # React Context API (PageHeaderContext 등)
+│
+├── data/ # 데이터 fetching 관련 함수 및 로직
+│
+├── lib/ # 인증, 유틸리티 등 핵심 비즈니스 로직
+│
+├── store/ # Zustand를 사용한 전역 상태 관리 (userStore)
+│
+└── types/ # 프로젝트 전반에서 사용되는 TypeScript 타입 정의
+```
+
 ## 핵심 기능 및 흐름
 
 1.  **회원가입 / 로그인 (`/auth`)**
