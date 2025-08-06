@@ -159,10 +159,10 @@ src/
 
 <table>
   <tr>
-    <td align="center"><img width="180"alt="jo" src="https://github.com/user-attachments/assets/76ab8b78-cb43-4f68-b859-7637a3b83b4b" /></td>
-    <td align="center"><img width="180"  alt="lee" src="https://github.com/user-attachments/assets/3b97cc23-4801-4841-b9fe-f0cb299ba398" /></td>
-    <td align="center"><img width="180" alt="park" src="https://github.com/user-attachments/assets/56430266-8077-4d15-b363-8eb506b8970d" /></td>
-    <td align="center"><img width="180" alt="kim" src="https://github.com/user-attachments/assets/0e81be10-d73e-48db-9789-0fa141ae9f22" />/td>
+    <td align="center"><img width="190"alt="jo" src="https://github.com/user-attachments/assets/76ab8b78-cb43-4f68-b859-7637a3b83b4b" /></td>
+    <td align="center"><img width="190"  alt="lee" src="https://github.com/user-attachments/assets/3b97cc23-4801-4841-b9fe-f0cb299ba398" /></td>
+    <td align="center"><img width="190" alt="park" src="https://github.com/user-attachments/assets/56430266-8077-4d15-b363-8eb506b8970d" /></td>
+    <td align="center"><img width="190" alt="kim" src="https://github.com/user-attachments/assets/0e81be10-d73e-48db-9789-0fa141ae9f22" /></td>
   </tr>
   <tr>
     <td align="center"><strong>팀장, PL</strong></td>
