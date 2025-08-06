@@ -7,65 +7,38 @@
 
 ## 서비스 소개
 
-저희 **세모(SEMO)** 는 같은 대학교 학생들을 위한 안전하고 활발한 중고거래 커뮤니티를 지향합니다. 복잡하고 익명성이 강한 외부 중고거래 플랫폼과 달리, 학교 이메일 인증을 통한 해당 대학교의 재학생만 이용할 수 있도록 설계되었습니다. 이를 통해 외부의 유입을 차단함으로써 안전한 거래 환경을 제공합니다. 비슷한 연령대의 대학생들로 구성된 커뮤니티 특성상, 전공 서적, 생활용품, 디지털 기기 등 공통된 수요를 가진 물품들을 중심으로 보다 활발하며 안전한 거래가 가능합니다.
+저희 **세모(SEMO)**는 같은 대학교 학생들을 위한 안전하고 활발한 중고거래 커뮤니티를 지향합니다. 복잡하고 익명성이 강한 외부 중고거래 플랫폼과 달리, 학교 이메일 인증을 통한 해당 대학교의 재학생만 이용할 수 있도록 설계되었습니다. 이를 통해 외부의 유입을 차단함으로써 안전한 거래 환경을 제공합니다. 비슷한 연령대의 대학생들로 구성된 커뮤니티 특성상, 전공 서적, 생활용품, 디지털 기기 등 공통된 수요를 가진 물품들을 중심으로 보다 활발하며 안전한 거래가 가능합니다.
 
-### 🏫 학교 커뮤니티 중심의 거래
+### 학교 커뮤니티 중심의 거래
 
 모든 사용자들은 학교 이메일을 통해 재학생임을 인증해야 하며 외부인의 유입 없이 대학교 구성원들끼리만 거래할 수 있어 보다 높은 신뢰도와 쉬운거래가 이루어질 수 있습니다. 익숙한 교내 또는 기숙사 주변 같이 학생들이 자주 오가는 공간에서의 직거래를 기본으로 하며 거래 과정에서 시간 낭비를 줄일 수 있습니다.
 
-### ⚡️ 실시간 채팅과 동적 UI
+### 실시간 채팅과 동적 UI
 
 단순 게시판 형 거래가 아니라 웹소켓(WebSocket) 기반의 실시간 채팅을 통해 판매자와 구매자 간의 즉각적인 소통을 지원합니다. 문의, 거래확정, 거래위치를 채팅 내에서 빠르게 주고 받을 수 있습니다. Next.js의 하이브리드 렌더링과 최적화된 데이터 로딩을 통해 사용자에게 빠르고 부드러운 UI/UX를 제공합니다.
 
-### 📈 신뢰 기반의 사용자 평점 시스템
+### 사용자 평점 시스템
 
 거래 후기 및 별점 시스템을 통해 판매자와 구매자 모두의 신뢰도를 가시적으로 확인할 수 있습니다. 이는 건전한 거래 문화를 조성하는 기반이 됩니다.
 
-## 프로젝트 구조
+### 공동구매 기능
 
-```
-src/
-├── app/ # Next.js App Router 기반 라우팅 및 페이지
-│   ├── (auth)/ # 로그인, 회원가입 등 인증 관련 페이지
-│   ├── school/ # 인증 후 접근 가능한 핵심 기능 페이지
-│   │   ├── market/ # 판매, 구매, 공동구매 등 거래 기능
-│   │   ├── user/   # 다른 사용자 프로필 조회
-│   │   ├── chat/   # 실시간 채팅
-│   │   └── myPage/ # 내 정보 및 활동 관리
-│   └── layout.tsx # 전역 레이아웃 및 프로바이더 설정
-│
-├── components/ # 재사용 가능한 UI 컴포넌트
-│   ├── common/   # 헤더, 네비게이션 등 공통 컴포넌트
-│   └── ui/       # 버튼, 인풋 등 원자적 UI 요소
-│
-├── contexts/ # React Context API (PageHeaderContext 등)
-│
-├── data/ # 데이터 fetching 관련 함수 및 로직
-│
-├── lib/ # 인증, 유틸리티 등 핵심 비즈니스 로직
-│
-├── store/ # Zustand를 사용한 전역 상태 관리 (userStore)
-│
-└── types/ # 프로젝트 전반에서 사용되는 TypeScript 타입 정의
-```
-
-## 기술 스택
-
-| 분류           | 툴                                                                                                                                                                                                                                                                                                                                                                            |
-| :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **언어**       | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)                                                                                                                                                                                                                                                                      |
-| **프레임워크** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)                                                                                                                                                                                     |
-| **스타일링**   | ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)                                                                                                                                                                                                                                                                 |
-| **상태 관리**  | ![Zustand](https://img.shields.io/badge/Zustand-592E83?style=flat&logo=zustand&logoColor=white)                                                                                                                                                                                                                                                                               |
-| **개발 환경**  | ![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)                                                                                                                                                                                                                                                     |
-| **협업**       | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white) |
+1:1 중고거래 기능뿐만 아니라 학생들 간의 공동구매 기능도 함께 제공합니다. 경제적인 부담이 큰 대학생들의 현실을 고려하여 하나의 물건을 여러개 구매하거나, 혼자 사기엔 양이 많거나 가격이 부담스러운 물품을 공동으로 구매하면 더 저렴하고 합리적인 소비가 가능합니다. 공구 참여인원 설정, 남은 인원 및 마감 시간 표시하여 공동구매 서비스를 이용할 수 있습니다.
 
 ## 핵심 기능 및 흐름
 
-1.  **온보딩 및 인증 (`/auth`)**
+1.  **회원가입 / 로그인 (`/auth`)**
     - 카카오 소셜 로그인을 통한 간편한 회원가입 및 로그인
     - 학교 이메일 인증을 통해 재학생 신분 확인
     - Zustand를 통해 로그인 상태 및 사용자 정보를 전역으로 관리
+
+<img width="403" height="738" alt="signup1" src="https://github.com/user-attachments/assets/d9c5815c-ffae-4bb0-
+a595-2b1963e7f2e2" />
+
+<img width="403" height="738" alt="signup2" src="https://github.com/user-attachments/assets/32547cfa-a6e0-4486-861d-44f56bfe6486" />
+
+
+
 
 2.  **중고 거래 (`/school/market`)**
     - 판매/구매/공동구매 탭으로 구분된 상품 목록 제공
