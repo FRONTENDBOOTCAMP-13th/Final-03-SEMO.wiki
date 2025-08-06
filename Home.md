@@ -162,8 +162,7 @@ src/
     <td align="center"><img width="200"alt="jo" src="https://github.com/user-attachments/assets/76ab8b78-cb43-4f68-b859-7637a3b83b4b" /></td>
     <td align="center"><img width="200"  alt="lee" src="https://github.com/user-attachments/assets/3b97cc23-4801-4841-b9fe-f0cb299ba398" /></td>
     <td align="center"><img width="200" alt="park" src="https://github.com/user-attachments/assets/56430266-8077-4d15-b363-8eb506b8970d" /></td>
-    <td align="center"><img width="200" alt="kim" src="https://github.com/user-attachments/assets/2b7fd65d-2721-42f6-9b65-86a592e10124" />
-/td>
+    <td align="center"><img width="200" alt="kim" src="https://github.com/user-attachments/assets/2b7fd65d-2721-42f6-9b65-86a592e10124" />/td>
   </tr>
   <tr>
     <td align="center"><strong>팀장, PL</strong></td>
