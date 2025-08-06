@@ -134,6 +134,7 @@ src/
     - 사용자의 판매/구매 내역 및 받은 거래 후기 확인
     - 클라이언트 캐싱을 통해 불필요한 API 호출을 최소화하여 페이지 로딩 성능 최적화
 
+
 5.  **마이페이지 (`/school/myPage`)**
     - 나의 판매/구매/관심 목록 등 모든 활동 내역을 통합 관리
     - 프로필 정보(이미지, 닉네임) 수정 기능
@@ -143,7 +144,6 @@ src/
 <img width="170" alt="myPage2" src="https://github.com/user-attachments/assets/f81bf516-8aa9-40f4-9311-588254d6f29d" />
 <img width="170" alt="myPage3" src="https://github.com/user-attachments/assets/843f7ba0-3c94-4dc2-a176-884d48916098" />
 <img width="170"  alt="myPage4" src="https://github.com/user-attachments/assets/aafefbfd-d1b9-4ba2-96c0-246376ee995b" />
-<img width="170"  alt="myPage5" src="https://github.com/user-attachments/assets/44ca6420-d6e5-4dd7-aea6-3b80ccd5d865" />
 
 
 ## 주요 아키텍처 전략
