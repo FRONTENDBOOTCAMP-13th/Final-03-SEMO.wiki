@@ -155,6 +155,32 @@ src/
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/fa99814b-02df-4509-82bb-e7859b707db7" />
 
 
+## SEMO 구성원
+
+<table>
+  <tr>
+    <td align="center"><img width="200"alt="jo" src="https://github.com/user-attachments/assets/76ab8b78-cb43-4f68-b859-7637a3b83b4b" /></td>
+    <td align="center"><img width="200"  alt="lee" src="https://github.com/user-attachments/assets/3b97cc23-4801-4841-b9fe-f0cb299ba398" /></td>
+    <td align="center"><img width="200" alt="park" src="https://github.com/user-attachments/assets/56430266-8077-4d15-b363-8eb506b8970d" /></td>
+    <td align="center"><img width="200" alt="kim" src="https://github.com/user-attachments/assets/2b7fd65d-2721-42f6-9b65-86a592e10124" />
+/td>
+  </tr>
+  <tr>
+    <td align="center"><strong>팀장, PL</strong></td>
+    <td align="center"><strong>팀원, PM</strong></td>
+    <td align="center"><strong>팀원</strong></td>
+    <td align="center"><strong>팀원</strong></td>
+  </tr>
+  <tr>
+    <td align="center">조한솔</td>
+    <td align="center">이훈진</td>
+    <td align="center">박시운</td>
+    <td align="center">김경민</td>
+  </tr>
+</table>
+
+<br />
+
 ## 팀원 역할 분담
 
 <!-- 팀원들의 이름과 주요 담당 역할을 아래 표에 채워주세요 -->
