@@ -62,7 +62,7 @@ flowchart TD
 
 ## Work Flow
 
-<img width="2354" alt="work-flow-white" src="https://github.com/user-attachments/assets/2e5d501c-c656-44b0-ad8f-48380aa51fca" />
+<img width="1920" alt="work-flow-white" src="https://github.com/user-attachments/assets/2e5d501c-c656-44b0-ad8f-48380aa51fca" />
 
 
 ## 프로젝트 구조
@@ -150,14 +150,9 @@ src/
 <img width="170"  alt="myPage4" src="https://github.com/user-attachments/assets/aafefbfd-d1b9-4ba2-96c0-246376ee995b" />
 
 
-## 주요 아키텍처 전략
+## Architecture Diagram
 
-- **하이브리드 렌더링 (SSR + CSR)**
-  - Next.js의 App Router를 활용, 초기 진입 시 서버에서 페이지의 뼈대(Shell)를 렌더링(SSR)하여 빠른 로딩 속도를 확보합니다.
-  - 이후 클라이언트에서 JavaScript가 활성화(Hydration)되면, 인증 정보가 필요한 동적 데이터를 비동기적으로 가져와(CSR) 화면을 완성합니다.
-
-- **데이터 캐싱을 통한 성능 최적화**
-  - 자주 변경되지 않는 데이터(예: 전체 회원 목록)는 최초 한 번만 API로 호출하고 클라이언트 스토어에 캐싱하여, 페이지 전환 시 발생하는 불필요한 네트워크 요청을 제거했습니다.
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/fa99814b-02df-4509-82bb-e7859b707db7" />
 
 
 ## 팀원 역할 분담
